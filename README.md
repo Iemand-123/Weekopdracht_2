@@ -1161,4 +1161,19 @@ plattegrond - testen en fixen
 plattegrond - testen en fixen
 
 </details>
+
+<details>
+<summary>07-12-2026 10:46:31 (UTC+01:00) | Opslaan | Iemand-123 | 2 gewijzigde bestanden (+6/−5)</summary>
+
+- **Uitgevoerd door:** Iemand-123
+- **Branch:** main
+- **Websitebestanden na deze actie:** 6
+- **Vorige opgeslagen versie:** [961935dcbc54fc71e22222cf13a2452ff7bf77d1](https://github.com/Iemand-123/Weekopdracht_2/commit/961935dcbc54fc71e22222cf13a2452ff7bf77d1)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| planning.html | Aangepast | 2 | 2 |
+| plattegrond.html | Aangepast | 4 | 3 |
+
+</details>
 <!-- arhc-weblab:log:end -->
